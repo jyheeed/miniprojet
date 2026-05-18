@@ -1,6 +1,0 @@
-
-	Shapiro-Wilk normality test
-
-data:  residuals_sample
-W = 0.98145, p-value < 2.2e-16
-

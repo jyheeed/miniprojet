@@ -1,8 +1,0 @@
-        Predicted
-Observed     0     1
-       0 35953   149
-       1  6091   112
-   Accuracy Sensitivity_Happy Specificity_NonHappy Precision_Happy   F1_Happy
-1 0.8524997        0.01805578            0.9958728       0.4291188 0.03465347
-  Balanced_Accuracy
-1         0.5069643
