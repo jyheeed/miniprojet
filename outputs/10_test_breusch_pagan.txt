@@ -1,0 +1,6 @@
+
+	studentized Breusch-Pagan test
+
+data:  model_multiple
+BP = 1905.3, df = 9, p-value < 2.2e-16
+

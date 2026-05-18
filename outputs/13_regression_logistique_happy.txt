@@ -1,0 +1,28 @@
+
+Call:
+glm(formula = happy_binary ~ danceability + loudness + speechiness + 
+    acousticness + instrumentalness + liveness + tempo + duration_min, 
+    family = binomial(link = "logit"), data = spotify_data, control = list(maxit = 50))
+
+Coefficients:
+                  Estimate Std. Error z value Pr(>|z|)    
+(Intercept)      -4.972695   0.143105 -34.749  < 2e-16 ***
+danceability      5.620761   0.117263  47.933  < 2e-16 ***
+loudness          0.170099   0.006024  28.239  < 2e-16 ***
+speechiness       0.019615   0.123980   0.158  0.87429    
+acousticness      0.124194   0.099682   1.246  0.21280    
+instrumentalness -0.187891   0.057352  -3.276  0.00105 ** 
+liveness          0.170860   0.087518   1.952  0.05090 .  
+tempo             0.003659   0.000597   6.128 8.88e-10 ***
+duration_min     -0.022285   0.011616  -1.918  0.05506 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+(Dispersion parameter for binomial family taken to be 1)
+
+    Null deviance: 35266  on 42304  degrees of freedom
+Residual deviance: 31666  on 42296  degrees of freedom
+AIC: 31684
+
+Number of Fisher Scoring iterations: 5
+

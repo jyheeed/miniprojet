@@ -1,0 +1,19 @@
+
+Call:
+lm(formula = valence ~ danceability, data = spotify_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.48272 -0.16635 -0.02543  0.15104  0.72314 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.005008   0.004428   1.131    0.258    
+danceability 0.550692   0.006726  81.874   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2167 on 42303 degrees of freedom
+Multiple R-squared:  0.1368,	Adjusted R-squared:  0.1368 
+F-statistic:  6703 on 1 and 42303 DF,  p-value: < 2.2e-16
+

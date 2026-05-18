@@ -1,0 +1,4 @@
+    danceability           energy         loudness      speechiness     acousticness 
+        1.243869         2.718657         2.121270         1.263047         1.384588 
+instrumentalness         liveness            tempo     duration_min 
+        2.022552         1.094395         1.118520         1.655514 

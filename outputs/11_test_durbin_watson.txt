@@ -1,0 +1,7 @@
+
+	Durbin-Watson test
+
+data:  model_multiple
+DW = 1.6187, p-value < 2.2e-16
+alternative hypothesis: true autocorrelation is greater than 0
+

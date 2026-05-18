@@ -1,0 +1,29 @@
+
+Call:
+lm(formula = valence ~ danceability + energy + loudness + speechiness + 
+    acousticness + instrumentalness + liveness + tempo + duration_min, 
+    data = spotify_data)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.63652 -0.15188 -0.02237  0.13678  0.74584 
+
+Coefficients:
+                   Estimate Std. Error t value Pr(>|t|)    
+(Intercept)      -4.280e-01  1.328e-02 -32.217  < 2e-16 ***
+danceability      6.529e-01  6.983e-03  93.501  < 2e-16 ***
+energy            3.908e-01  8.796e-03  44.429  < 2e-16 ***
+loudness         -2.789e-03  4.856e-04  -5.744 9.32e-09 ***
+speechiness       8.734e-02  8.735e-03   9.999  < 2e-16 ***
+acousticness      1.709e-01  6.755e-03  25.295  < 2e-16 ***
+instrumentalness -1.357e-01  3.761e-03 -36.072  < 2e-16 ***
+liveness          2.124e-03  5.843e-03   0.363    0.716    
+tempo             7.087e-04  4.349e-05  16.294  < 2e-16 ***
+duration_min     -1.036e-02  7.353e-04 -14.086  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2017 on 42295 degrees of freedom
+Multiple R-squared:  0.2521,	Adjusted R-squared:  0.252 
+F-statistic:  1584 on 9 and 42295 DF,  p-value: < 2.2e-16
+

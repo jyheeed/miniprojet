@@ -1,0 +1,70 @@
+PROJET : Analyse statistique des chansons Spotify selon l'humeur musicale
+======================================================================
+
+Nombre de chansons analysees : 42305
+
+PROBLEMATIQUE :
+Dans quelle mesure les caracteristiques audio d'une chanson permettent-elles d'expliquer son humeur musicale et de differencier les genres musicaux ?
+
+CREATION DE LA VARIABLE MOOD :
+Happy : energy >= 0.6 et valence >= 0.6
+Energetic : energy >= 0.6 et valence < 0.6
+Relax : energy < 0.6 et valence >= 0.6
+Sad : energy < 0.6 et valence < 0.6
+
+REPARTITION DES HUMEURS :
+       mood     n percentage          label
+1       Sad  7611      17.99  7611 (17.99%)
+2     Relax  1256       2.97   1256 (2.97%)
+3 Energetic 27235      64.38 27235 (64.38%)
+4     Happy  6203      14.66  6203 (14.66%)
+
+ANALYSE DESCRIPTIVE :
+La distribution de energy montre si le dataset contient majoritairement des chansons dynamiques.
+La distribution de valence montre si les chansons ont une ambiance positive ou negative.
+Le graphique Energy-Valence montre visuellement les quatre zones de classification.
+
+CORRELATION :
+La matrice de correlation permet d'identifier les relations lineaires entre les variables audio.
+Relations importantes a commenter : energy/loudness, energy/acousticness, danceability/valence, instrumentalness/duration_min.
+
+REGRESSION SIMPLE :
+Le modele valence ~ energy permet de tester si l'energie explique la valence.
+Souvent, energy seule explique tres peu la valence.
+Le modele valence ~ danceability est ajoute car danceability est souvent plus liee a valence.
+
+REGRESSION MULTIPLE :
+Le modele multiple explique valence avec plusieurs variables audio.
+Il faut commenter le R2, les p-values et le signe des coefficients.
+
+VERIFICATION DES HYPOTHESES :
+VIF < 5 : pas de probleme grave de multicolinearite.
+Breusch-Pagan significatif : presence possible d'heteroscedasticite.
+Shapiro significatif : residus pas parfaitement normaux, mais le dataset est grand.
+Durbin-Watson : a commenter avec prudence car les donnees ne sont pas temporelles.
+
+REGRESSION LOGISTIQUE :
+Le modele predit Happy ou Non-Happy.
+Il faut commenter Accuracy, Sensitivity, Specificity, F1-score et Balanced Accuracy.
+L'accuracy seule peut etre trompeuse si les classes sont desequilibrees.
+
+ACP :
+L'ACP reduit les dimensions et permet de visualiser les profils musicaux.
+Le cercle des correlations aide a interpreter les axes.
+
+CLUSTERING :
+Le K-means cree quatre groupes de chansons a partir des variables audio.
+Comparer les clusters avec les moods pour voir si les groupes automatiques ressemblent aux humeurs.
+
+AFC :
+L'AFC etudie la relation entre genre musical et humeur.
+Les genres proches d'une humeur sur le graphique sont associes statistiquement a cette humeur.
+
+ACM :
+L'ACM analyse plusieurs variables qualitatives ensemble : mood, genre, mode, tempo_cat, duration_cat, dance_cat, acoustic_cat.
+
+CONCLUSION :
+Les caracteristiques audio permettent de decrire partiellement l'humeur musicale.
+Energy seule ne suffit pas a expliquer valence.
+La regression multiple, l'ACP, le clustering, l'AFC et l'ACM donnent une analyse plus complete.
+Limites : pas de paroles, pas de popularite, seuils simples pour mood, classes desequilibrees.
